@@ -1,0 +1,15 @@
+# BowDing Configuration
+
+# Volume for the ding sound (0.0 to 1.0 is normal)
+volume: 1.0
+
+# Pitch for the ding sound (1.0 is normal)
+pitch: 0.5
+
+# If true, the ding will ALSO happen when hitting players.
+# Vanilla already dings on player hits, so if this is true you may hear double-dings.
+dingPlayers: false
+
+# Cooldown in milliseconds per player (prevents rapid spam)
+# 0 = no cooldown
+cooldownMs: 150

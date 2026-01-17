@@ -1,0 +1,17 @@
+name: BowDing
+version: 1.1.5
+main: com.brennansplugins.bowding.BowDing
+api-version: "1.21"
+author: Brennan
+description: Plays the bow ding sound when a player hits any entity with an arrow.
+
+commands:
+  bowding:
+    description: BowDing admin command
+    usage: /bowding info | /bowding reload
+    permission: bowding.admin
+
+permissions:
+  bowding.admin:
+    description: Allows reloading BowDing config
+    default: op
